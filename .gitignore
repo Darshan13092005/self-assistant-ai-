@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.venv
+venv/
+ENV/
+env/
+config/api_keys.json
+config/certs/jarvis.key
+config/certs/jarvis.crt
